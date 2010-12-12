@@ -1,3 +1,5 @@
-Welcome to the django-oscar wiki!
+**Coding conventions**
 
-Please add documentation of features as the emerge.
+* All code should be pep8 compliant
+* Date fields should start date_ as in date_created, date_published
+
