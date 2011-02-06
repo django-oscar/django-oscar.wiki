@@ -45,7 +45,8 @@ Filters:
 
 Request:
 
-`{'quantity': 10, 'shipping_status': 'acknowledged'}`
+`{'shipping_status': 'acknowledged'}` - Update every item inline
+`{'shipping_status': {'acknowledged': 10, 'cancelled': 1}}` - Fine-grained control
 
-If quantity is omitted, the entire quantity of the line is assumed
+
 
