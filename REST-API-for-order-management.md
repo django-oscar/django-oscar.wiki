@@ -6,8 +6,8 @@ Supported methods and resources:
 
 Filters:
 
-* `after=2010-10-01` - Return all objects created after 2010-10-01
-* `before=2010-10-31` - Return all objects created before 2010-10-31
+* `after=2010-10-01` - Return all orders placed after 2010-10-01
+* `before=2010-10-31` - Return all orders placed before 2010-10-31
 
 **Retrieve a summary of an order with number 123 (not id)**
 
