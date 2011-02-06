@@ -39,16 +39,13 @@ Filters:
 
 **Update shipping status of an order line**:
 
-`POST /order/123/batch/34/line/100` 
+`POST /order/123/batch/34/line/100/` 
 
 `POST /order/123/line/` 
 
 Request:
 
-`{`
-`    'quantity': 10,`
-`    'shipping_status': 'acknowledged'`
-`}`
+`{'quantity': 10, 'shipping_status': 'acknowledged'}`
 
 If quantity is omitted, the entire quantity of the line is assumed
 
