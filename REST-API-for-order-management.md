@@ -23,9 +23,9 @@ Filters:
 
 **Retrieve a list of lines**
 
-`GET /order/123/batch/34/lines/` [within batch 34, part of order 123]
+`GET /order/123/batch/34/lines/` [just lines within batch 34, part of order 123]
 
-`GET /order/123/lines/` [within order 123]
+`GET /order/123/lines/` [all lines within order 123]
 
 Filters:
 
