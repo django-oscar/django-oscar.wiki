@@ -7,6 +7,7 @@ Supported methods and resources:
 Filters:
 
 * `after=2010-10-01` - Return all orders placed after 2010-10-01
+
 * `before=2010-10-31` - Return all orders placed before 2010-10-31
 
 **Retrieve a summary of an order with number 123 (not id)**
@@ -31,6 +32,8 @@ Filters:
 
 * `at_shipping_status` - Returns lines at the specified shipping status (use the code)
 
+* `at_payment_status` - Returns lines at the specified payment status (use the code)
+
 **Retrieve a summary of a lines with ids 100,101,102**
 
 `GET /order/123/batch/34/line/100;101;102` 
@@ -45,7 +48,8 @@ Filters:
 
 Request:
 
-`{'shipping_status': 'acknowledged'}` - Update every item inline
+`{'shipping_status': 'acknowledged'}` - Update every item in line
+
 `{'shipping_status': {'acknowledged': 10, 'cancelled': 1}}` - Fine-grained control
 
 
