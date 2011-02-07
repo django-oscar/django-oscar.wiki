@@ -28,11 +28,15 @@ Filters:
 
 `GET /order/123/lines/` [all lines within order 123]
 
+`GET /lines/` [all lines]
+
 Filters:
 
 * `at_shipping_status` - Returns lines at the specified shipping status (use the code)
 
 * `at_payment_status` - Returns lines at the specified payment status (use the code)
+
+* `partner` - Returns lines fulfilled by a particular partner
 
 **Retrieve a summary of a lines with ids 100,101,102**
 
