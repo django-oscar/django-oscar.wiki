@@ -48,7 +48,7 @@ Filters:
 
 `POST /order/123/batch/34/line/100/` 
 
-`POST /order/123/line/` 
+`POST /order/123/lines/` 
 
 Request:
 
