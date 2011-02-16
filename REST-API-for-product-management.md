@@ -11,6 +11,7 @@ Here `9780552149525` is the UPC for the item, while `AA123330` is the partner re
 Request body:
 
 `{ 'price_excl_tax': 12.99, 'num_in_stock': 45}`
+
 `{'currency_code': 'GBP', 'price_excl_tax': 12.99, 'num_in_stock': 45}` - Currency is optional (will use site default if not specified)
 
 **Update stock-level/price for an item:**
@@ -20,6 +21,7 @@ Request body:
 Request body:
 
 `{'num_in_stock': 45}`
+
 `{'price_excl_tax': '10.99'}`
 
 **Remove a stock record for an item:**
