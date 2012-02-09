@@ -1,4 +1,0 @@
-Not for immediate development but for later on:
-
-* Spam filtering of reviews.
-* Sorting reviews by 'hotness', like Reddit/Digg.
