@@ -31,12 +31,12 @@ For version 0.2
 
 
 
-For version 0.2
+For version 0.3
 ===============
 
 
-Backlog
-=======
+Backlog features
+================
 
 * Integration layer with a auth library to enable fast integrations with
   Facebook, Google, Twitter etc
@@ -47,8 +47,6 @@ Backlog
   would make a keyword-driven content block possible.  Eg, a customer searches
   for 'harry potter' and a all products tagged 'potter' can appear.
 
-* View user's reviews within their user dashboard page
-
 * Content block click tracking
 
 * Track all dashboard actions
@@ -58,3 +56,5 @@ Backlog
 * Wishlists
 
 * Paypal integration
+
+* Product tagging -> tag-driven merchandising
