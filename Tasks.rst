@@ -1,6 +1,8 @@
 Tasks
 =====
 
+Just a rough list of outstanding tasks for oscar.
+
 Catalogue
 ---------
 
@@ -15,13 +17,12 @@ Dashboard
 * Capture shipping reference
 * View shipping event as dispatch note
 * Re-order search blocks
-
+* Manage emails
 
 Profile
 -------
 
 * Search order history
-
 
 Promotions
 ----------
