@@ -2,6 +2,39 @@
 Roadmap
 =======
 
+Core Oscar
+==========
+
+Items on the roadmap are subject to changing with Tangent's priorities.
+
+0.3
+---
+
+* Rewrite of search app to use Solr and probably not Haystack.
+* Much better support for variant products which aren't handled very well at the
+  moment.
+* Dashboard issue management
+* Tracking all dashboard actions
+* Better support for role-based permissions
+* Category management
+* Support for more sophisticated promotions, eg tabbed promotions and countdowns
+
+Backlog
+-------
+
+* Interactive help section with model-based FAQ
+
+* Product tagging.  This would allow keywords to be assigned to a product which
+  would make a keyword-driven content block possible.  Eg, a customer searches
+  for 'harry potter' and a all products tagged 'potter' can appear.
+
+* Content block click tracking
+
+* Wishlists
+
+* i18n
+
+
 Extensions
 ==========
 
@@ -25,36 +58,3 @@ Extensions
   - Partner blacklisting
   - Dashboard control of the partner picker algorithm
 
-
-For version 0.2
-===============
-
-
-
-For version 0.3
-===============
-
-
-Backlog features
-================
-
-* Integration layer with a auth library to enable fast integrations with
-  Facebook, Google, Twitter etc
-
-* FAQ app with model for a question, plus search and favoriting features
-
-* Product tagging.  This would allow keywords to be assigned to a product which
-  would make a keyword-driven content block possible.  Eg, a customer searches
-  for 'harry potter' and a all products tagged 'potter' can appear.
-
-* Content block click tracking
-
-* Track all dashboard actions
-
-* App for building help pages
-
-* Wishlists
-
-* Paypal integration
-
-* Product tagging -> tag-driven merchandising
