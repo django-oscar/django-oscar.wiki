@@ -1,8 +1,8 @@
-## Structure:
+## Structure
 
 * A wishlist has a name, an owner and can be public or private
 
-## Stories:
+## Stories
 
 A user can:
 * add a product to one of their wishlists
