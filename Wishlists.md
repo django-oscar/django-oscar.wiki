@@ -13,6 +13,9 @@ A user can:
 * move a product to another wishlist
 * search public wishlists by customer name or email address
 * view another user's public wishlist
+* can specify a default delivery address for each of their own wishlists
+* buy an item off another user's wishlist, sending it to either the default address (for the list) or a new address
+* choose the priority of each item in their wishlists
 
 Notes:
 * Landmark already has wishlists so we should try and cherry-pick the good bits
