@@ -1,0 +1,19 @@
+## Structure:
+
+* A wishlist has a name, an owner and can be public or private
+
+## Stories:
+
+A user can:
+* add a product to one of their wishlists
+* create a new named wishlist
+* change the name and sharing settings of a wishlist
+* remove a product from an existing wishlist
+* move a product from their wishlist to their basket
+* move a product to another wishlist
+* search public wishlists by customer name or email address
+* view another user's public wishlist
+
+Notes:
+* Landmark already has wishlists so we should try and cherry-pick the good bits
+* We should use Amazon as a guide for how to do this well.
