@@ -1,3 +1,5 @@
+See discussion: https://groups.google.com/forum/?fromgroups=#!topic/django-oscar/SGjelbMQX6U
+
 ## Structure
 
 * A wishlist has a name, an owner and can be public or private
@@ -25,4 +27,3 @@ Notes:
 * Landmark already has wishlists so we should try and cherry-pick the good bits
 * We should use Amazon as a guide for how to do this well.
 * We should check-out how our competitors do it too to make sure we're not missing a trick.
-
