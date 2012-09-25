@@ -15,7 +15,7 @@ A user can:
 * view another user's public wishlist
 * can specify a default delivery address for each of their own wishlists
 * buy an item off another user's wishlist, sending it to either the default address (for the list) or a new address
-** Does that mean I can buy an item for someone else and send it to the default address specified in the list? 
+  * Does that mean I can buy an item for someone else and send it to the default address specified in the list? 
 * choose the priority of each item in their wishlists
 
 Notes:
