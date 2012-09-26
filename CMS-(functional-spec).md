@@ -30,4 +30,7 @@ We should use a custom templatetag for the navigation.
 ## Questions
 * Should each page type have a fixed template (configured per project)? 
 
+## Notes
+It's definitely worth playing around with both FeinCMS and django-CMS to see how they handle page models, and to see if integrating with one of them would solve our problems.  It may be that we need to implement a WYSIWYG and e-commerce aware UI that writes back to a FeinCMS backend (rather than writing our own CMS models).
+
 
