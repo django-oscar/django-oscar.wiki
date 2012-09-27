@@ -10,6 +10,8 @@ An admin can use the dashboard to:
 * Move pages within the tree
 * Manage page visibility via start/end dates, and draft/published/archived status.  
 * Set a flag on a page so it's not visible in the navigation
+* Preview a page within the site
+* Add widgets from a pre-defined set to a section of the page
 
 When creating a new page, the admin will be asked what "type" of page to create.  The available types should include:
 * Article pages.  These are effectively blog-like articles in that they have a title, body, author, date.  When shown in navigation, we would sort by publication date.
