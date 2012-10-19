@@ -5,7 +5,8 @@ Before pushing to PyPI:
 * Update the CHANGELOG with details of the new release, including any relevant upgrading notes
 
 Push to PyPI:
-./setup.py sdist upload
+
+    ./setup.py sdist upload
 
 Post-release:
 * Tweet about it
