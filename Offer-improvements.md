@@ -14,6 +14,12 @@ New features:
 * Custom ranges defined by an application 
 * Custom benefits/conditions too (that can be registered)
 
+Ranges:
+
+* Have their own slug, title, description
+* Have their own browsing page 
+* Offer upsell messages link to the range
+
 
 
 
