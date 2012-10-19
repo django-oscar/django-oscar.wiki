@@ -1,6 +1,7 @@
 Dashboard refinements:
 
 * When creating multibuy - hide inputs that aren't used (eg benefit value, max_affected_items)
+* Review UX
 
 Offer availability settings:
 
