@@ -14,6 +14,6 @@ Post-release:
 * Update readthedocs to use the new version as the latest (only relevant for major version bumps)
 * Update Google Drive stats
 * Update oscarcommerce.com
-* Clean up remote branches that are no longer needed.  Delete with
+* Clean up remote branches that are no longer needed.  Delete with:
 
     git push origin :branch-to-delete
