@@ -6,6 +6,7 @@ Dashboard refinements:
 Consumptions:
 
 * Track consumption by value as well as count
+* From Patryk: I'd still want to have an explicit distinction between "cheapest of condition range for free" and "cheapest of benefit range in addition to whatever is in condition"
 
 Offer availability settings:
 
@@ -27,7 +28,6 @@ Ranges:
 * Have their own slug, title, description
 * Have their own browsing page 
 * Offer upsell messages link to the range
-
 
 
 
