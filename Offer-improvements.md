@@ -29,5 +29,12 @@ Ranges:
 * Have their own browsing page 
 * Offer upsell messages link to the range
 
+Notes from IM:
 
-
+Patryk Zawadzki		knowing both ends of condition/benefit might be useful for checking whether a condition applies			18:00
+Patryk Zawadzki		say you want a condition that gives you one X for free if there are at least two of X and/or Y			18:00
+Patryk Zawadzki		valid sets are XXY, XXX and XYY but currently it will also match XX because it separately checks whether there are at least two of X and/or Y and separately gives you an X for free			18:01
+Patryk Zawadzki		there's also the case of "20% off books if you buy three or more" etc.			18:03
+Patryk Zawadzki		where the benefit and condition need to cooperate			18:03
+Patryk Zawadzki		you'd also be easily able to tell how many times a particular condition wants to apply			18:04
+Patryk Zawadzki		so no need to apply it over and over in a loop
