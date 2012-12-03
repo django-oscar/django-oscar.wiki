@@ -17,4 +17,4 @@ Post-release:
 * Update oscarcommerce.com
 * Clean up remote branches that are no longer needed.  Delete with:
 
-    git push origin :branch-to-delete
+      git push origin :branch-to-delete
