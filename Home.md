@@ -1,6 +1,6 @@
 Welcome to the Oscar wiki.  This is used for several purposes:
 
-* To house documentation on working on Oscar features and releasing
+* To house documentation on Oscar development (like the [release process](Releasing))
 * For gathering requirements for functional specs
 
 ### New features in development
