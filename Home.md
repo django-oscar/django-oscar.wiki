@@ -11,3 +11,7 @@ These are active functional specs:
 * [[Wishlists]]
 * [[Ticketing]]
 * [[Offer improvements]]
+
+### Features that need to be discussed
+
+* [[Tax Rules]]
