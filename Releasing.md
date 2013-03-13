@@ -18,7 +18,7 @@ Translation:
 * Merge in any i18n pull requests
 * Push back to transifex:
 
-        tx push
+        tx push -s -t
 
 Before pushing to PyPI:
 
