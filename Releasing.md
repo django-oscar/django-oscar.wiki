@@ -4,6 +4,22 @@ These are the steps involved:
 
 ### Pre-release
 
+Translation:
+
+* Pull updates from Transifex with:
+      
+        tx pull -af
+
+* Update `.po` files for all locales with:
+
+        cd oscar
+        django-admin.py makemessages -a
+
+* Merge in any i18n pull requests
+* Push back to transifex:
+
+        tx push
+
 Before pushing to PyPI:
 
 * Make sure the tests pass (obviously)
