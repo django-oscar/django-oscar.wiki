@@ -2,13 +2,13 @@ _This page is a guide to releasing new versions of Oscar.  It's documented as th
 
 These are the steps involved:
 
-### Pre-release
+## Pre-release
 
-Translation:
+### Translation strings
 
 * Pull updates from Transifex with:
       
-        tx pull -af
+        tx pull -a
 
 * Update `.po` files for all locales with:
 
@@ -20,6 +20,8 @@ Translation:
 
         tx push -s -t
 
+### Things to check
+
 Before pushing to PyPI:
 
 * Make sure the tests pass (obviously)
@@ -27,8 +29,7 @@ Before pushing to PyPI:
 
         git log --name-status 0.3.. | grep migration 
 
-* Update the CHANGELOG with details of the new release, including any relevant upgrading notes
-* Browse the questions asked on the mailing list and consider writing new documentation recipes to cover these cases.  This is a good way of improving the documentation.
+* Update the `CHANGELOG` with details of the new release, including any relevant upgrading notes
 
 ### Release
 
