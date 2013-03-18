@@ -31,13 +31,13 @@ Before pushing to PyPI:
 
 * Update the `CHANGELOG` with details of the new release, including any relevant upgrading notes
 
-### Release
+## Release
 
 Push to PyPI:
 
     ./setup.py sdist upload
 
-### Post-release
+## Post-release
 
 * Tweet about it via @django_oscar
 * Email mailing list with link to release notes
