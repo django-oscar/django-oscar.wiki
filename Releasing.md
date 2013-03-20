@@ -1,6 +1,6 @@
 _This page is a guide to releasing new versions of Oscar.  It's documented as there are quite a few things to do._
 
-These are the steps involved:
+These are the steps involved.
 
 ## Pre-release
 
@@ -16,9 +16,9 @@ These are the steps involved:
         django-admin.py makemessages -a
 
 * Merge in any i18n pull requests
-* Push back to transifex:
+* Push both the source (`-s`) and translation (`-t`) files up to transifex:
 
-        tx push -s -t
+        tx push -st
 
 ### Things to check
 
