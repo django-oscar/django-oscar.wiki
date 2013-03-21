@@ -19,6 +19,10 @@ These are the steps involved.
 * Push both the source (`-s`) and translation (`-t`) files up to transifex:
 
         tx push -st
+* Update compiled message files and commit:
+
+        cd oscar
+        django-admin.py compilemessages
 
 ### Things to check
 
