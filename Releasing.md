@@ -24,6 +24,14 @@ These are the steps involved.
         cd oscar
         django-admin.py compilemessages
 
+### CSS
+
+Build the CSS files from LESS using:
+
+    make css
+
+We don't store the CSS files in git to avoid duplication problems.  The Less files are the definitive source.
+
 ### Things to check
 
 Before pushing to PyPI:
