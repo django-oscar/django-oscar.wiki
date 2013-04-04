@@ -32,6 +32,12 @@ Build the CSS files from LESS using:
 
 We don't store the CSS files in git to avoid duplication problems.  The Less files are the definitive source.
 
+### Docs
+
+Check all settings are documented.  Grab all used ones using:
+
+    ack -hor "OSCAR_\w+" oscar/ | sort | uniq
+
 ### Things to check
 
 Before pushing to PyPI:
