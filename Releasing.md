@@ -12,8 +12,7 @@ These are the steps involved.
 
 * Update `.po` files for all locales with:
 
-        cd oscar
-        django-admin.py makemessages -a
+        make messages
 
 * Merge in any i18n pull requests
 * Push both the source (`-s`) and translation (`-t`) files up to transifex:
@@ -21,8 +20,7 @@ These are the steps involved.
         tx push -st
 * Update compiled message files and commit:
 
-        cd oscar
-        django-admin.py compilemessages
+        make compiledmessages
 
 ### CSS
 
