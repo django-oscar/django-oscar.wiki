@@ -1,0 +1,39 @@
+This page contains notes on integrating an Oscar site with a CMS.  
+
+Features of particular note (taken from RFPs I've seen):
+
+- Can pages be published on certain date ranges
+- Can pages go through an approval work-through
+- In-page, WYSIWYG editing
+- Multi-language support
+- Easy integration with Oscar's products, cateogories etc.  Eg, can we embed hero-product block, carousels - that kind of thing easily in CMS-controlled pages
+- Can the CMS be used to control content within a non-CMS page.  Eg on a category listing page.
+- Audit trails of actions
+- Form builders and data export
+- Manual control of URLs
+- Asset management (images, files, videos etc)
+- Calendar functionality
+
+# Mezzanine
+
+Tested with v1.4.10
+Branch: cms/mezzanine
+
+Installation:
+
+* Not obvious how to install into an existing project (eg you can't use their createdb command).  You have to pick lots of settings from their template project.  Clearly intended to be used standalone.
+
+# FeinCMS
+
+Installation:
+
+* Easy to set-up and get working.  The registering of content-types feels a little weird though.
+
+Notes:
+
+* Dashboard runs within the admin (difficult to integrate into Oscar's dashboard, probably)
+
+# Django-CMS
+
+
+# FancyPages
