@@ -23,14 +23,15 @@ Things to try and implement:
 
 # Mezzanine
 
-Tested with v1.4.10
-Branch: cms/mezzanine
+Details:
+- Tested with v1.4.10
+- Branch: cms/mezzanine
 
 Installation:
 
 * Not obvious how to install into an existing project (eg you can't use their createdb command).  You have to pick lots of settings from their template project.  Clearly intended to be used standalone.
-* Has a template clash with Oscar as they both define a `base.html`.  Hence Mezzanine's pages don't show up as Oscar's `base.html` takes precendence.
-
+* Has a template clash with Oscar as they both define a `base.html`.  Hence Mezzanine's pages don't show up as Oscar's `base.html` takes precendence.  Need to tweak a couple of Oscar's layout templates to extend `oscar/base.html` to work around this.  Thank goodness Oscar is so flexible!
+* Some URL paths clash with Oscar's (eg `/search/`)
 
 # FeinCMS
 
