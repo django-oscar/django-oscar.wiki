@@ -14,6 +14,13 @@ Features of particular note (taken from RFPs I've seen):
 - Asset management (images, files, videos etc)
 - Calendar functionality
 
+Things to try and implement:
+
+- Standalone CMS-controlled tree of pages (with nav, breadcrumbs)
+- CMS-controlled homepage
+- CMS-controlled areas in product/category pages
+- Integration with Oscar's products
+
 # Mezzanine
 
 Tested with v1.4.10
@@ -22,6 +29,8 @@ Branch: cms/mezzanine
 Installation:
 
 * Not obvious how to install into an existing project (eg you can't use their createdb command).  You have to pick lots of settings from their template project.  Clearly intended to be used standalone.
+* Has a template clash with Oscar as they both define a `base.html`.  Hence Mezzanine's pages don't show up as Oscar's `base.html` takes precendence.
+
 
 # FeinCMS
 
