@@ -70,7 +70,7 @@ Here a few things that Oscar does better than most of its competitors:
 - Designer friendly - there are no constraints on the design.  Oscar allows you to use your own templates if you like.
 - Modern design built using LESS and Bootstrap.
 - Mobile friendly - the default templates are responsive
-- Works with Postgres (which is better at protected your data integrity than MySQL)
+- Works with Postgres (which is better at protecting your data integrity than MySQL)
 - Can work with any leading Django CMS (you're not force to use a particular one)
 - Is just a Django app so you can mix it into existing Django projects, and also make use of the Django extension ecosystem.  Celery is a particularly useful packages to use alongside Oscar.
 - Works by default with Solr, ElasticSearch etc
