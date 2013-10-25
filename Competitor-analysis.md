@@ -74,7 +74,6 @@ Here a few things that Oscar does better than most of its competitors:
 - Can work with any leading Django CMS (you're not force to use a particular one)
 - Is just a Django app so you can mix it into existing Django projects, and also make use of the Django extension ecosystem.  Celery is a particularly useful packages to use alongside Oscar.
 - Works by default with Solr, ElasticSearch etc
-- 
 
 
 
