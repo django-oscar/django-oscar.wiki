@@ -15,9 +15,6 @@ These are the steps involved.
         make messages
 
 * Merge in any i18n pull requests
-* Push both the source (`-s`) and translation (`-t`) files up to transifex:
-
-        tx push -st
 * Update compiled message files and commit:
 
         make compiledmessages
