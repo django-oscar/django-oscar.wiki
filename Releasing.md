@@ -33,6 +33,10 @@ Check all settings are documented.  Grab all used ones using:
 
     ack -hor "OSCAR_\w+" oscar/ | sort | uniq
 
+### Contributors
+
+Update list of Oscar contributors.
+
 ### Things to check
 
 Before pushing to PyPI:
