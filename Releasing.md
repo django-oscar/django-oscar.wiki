@@ -10,6 +10,8 @@ These are the steps involved.
       
         tx pull -a
 
+* Add directories in locale/ for newly approved languages
+
 * Update `.po` files for all locales with:
 
         make messages
