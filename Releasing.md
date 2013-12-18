@@ -37,7 +37,9 @@ Check all settings are documented.  Grab all used ones using:
 
 ### Contributors
 
-Update list of Oscar contributors.
+Update list of Oscar contributors:
+
+    git log --format="%aN" | sort | uniq -c | sort -rn | awk '$1>=$THRESHOLD {$1=""; print $0}' | cut -d" " -f2- > AUTHORS
 
 ### Things to check
 
