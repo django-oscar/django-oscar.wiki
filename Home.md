@@ -9,12 +9,10 @@ Welcome to the Oscar wiki.  This is used for several purposes:
 These are active functional specs:
 
 * [[CMS]]
-* [[Wishlists]]
 * [[Ticketing]]
 * [[Offer improvements]]
 
 
 ### Features that need to be discussed
 
-* [[Tax Rules]]
 * [[Search]]
