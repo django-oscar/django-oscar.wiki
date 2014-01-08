@@ -51,6 +51,7 @@ Before pushing to PyPI:
         git log --name-status 0.3.. | grep migration 
 
 * Update the `CHANGELOG` with details of the new release, including any relevant upgrading notes
+* Ensure docs are building on readthedocs correctly.
 
 ## Release
 
