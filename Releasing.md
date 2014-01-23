@@ -18,11 +18,9 @@ These are the steps involved.
 
 ### Translation strings
 
-* Pull updates from Transifex with:
+* Pull updates from Transifex (forcing download of all files) with:
       
-        tx pull -a
-
-* Add directories in locale/ for newly approved languages
+        tx pull -a -f
 
 * Update `.po` files for all locales with:
 
