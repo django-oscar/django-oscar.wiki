@@ -4,6 +4,18 @@ These are the steps involved.
 
 ## Pre-release
 
+### Tests
+
+* Check Travis
+
+* Run tox
+
+        tox
+
+### Lint
+
+        ./lint.sh
+
 ### Translation strings
 
 * Pull updates from Transifex with:
