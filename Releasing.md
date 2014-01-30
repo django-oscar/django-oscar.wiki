@@ -51,15 +51,21 @@ Update list of Oscar contributors:
 
     git log --format="%aN" | sort | uniq -c | sort -rn | awk '$1>=$THRESHOLD {$1=""; print $0}' | cut -d" " -f2- > AUTHORS
 
+### Migrations
+
+Ensure that any new migrations are correctly numbered (i.e. there are no apps with two migrations using the same   number).  You can view the migrations committed since a tag using:
+
+    git log --name-status 0.3.. | grep migration 
+
+Ensure that the User model isn't hard-coded in any of the migrations.
+
+    ack-grep --noignore-dir=migrations "'auth.[uU]ser'"
+
 ### Things to check
 
 Before pushing to PyPI:
 
 * Make sure the tests pass (obviously)
-* Ensure that any new migrations are correctly numbered (ie there are no apps with two migrations using the same   number).  You can view the migrations committed since a tag using:
-
-        git log --name-status 0.3.. | grep migration 
-
 * Update the `CHANGELOG` with details of the new release, including any relevant upgrading notes
 * Ensure docs are building on readthedocs correctly.
 
