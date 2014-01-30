@@ -61,6 +61,13 @@ Ensure that the User model isn't hard-coded in any of the migrations.
 
     ack-grep --noignore-dir=migrations "'auth.[uU]ser'"
 
+The following commands can be used to do most of the necessary work if matches are found.
+
+    find . -type f -name 00*.py | xargs sed -i "s/u'auth.user':/AUTH_USER_MODEL:/g"
+    find . -type f -name 00*.py | xargs sed -i "s/u\"orm\['auth.User'\]\"/u\"orm['{}']\".format(AUTH_USER_MODEL)\"/g"
+    find . -type f -name 00*.py | xargs sed -i "s/'object_name': 'User'/'object_name': AUTH_USER_MODEL_NAME/g"
+    find . -type f -name 00*.py | xargs sed -i "s/to=orm\['auth.User'\]/to=orm[AUTH_USER_MODEL]/g"
+
 ### Things to check
 
 Before pushing to PyPI:
