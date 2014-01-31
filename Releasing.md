@@ -57,7 +57,7 @@ Ensure that any new migrations are correctly numbered (i.e. there are no apps wi
 
     git log --name-status 0.3.. | grep migration 
 
-Ensure that the User model isn't hard-coded in any of the migrations.
+Ensure that the User model isn't hard-coded in any of the migrations. You can either do the manual process below or try [swapify](https://github.com/elbaschid/swapify).
 
     ack-grep --noignore-dir=migrations "'auth.[uU]ser'"
 
