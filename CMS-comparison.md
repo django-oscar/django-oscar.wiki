@@ -45,6 +45,25 @@ Notes:
 
 # Django-CMS
 
+Details:
+- Tested with v2.4.3
+- Branch: cms/django-cms
+
+Installation:
+
+* Quite involved to install but not too bad.
+* It requires clobbering `base.html` so the Sekizai tags can be used (they don't work in overridden blocks).
+* Fairly straightforward to add breadcrumbs and menu entries
+
+Notes:
+
+* Uses the admin for page creation and management
+* Has a slick in-page editing facility
+
+Gotchas:
+
+* The slug of the first page in the list is ignored (as it is treated as the homepage).
+* The admin shows a JS alert warning of unsaved plugins even tho they are saved.
 
 # FancyPages
 
