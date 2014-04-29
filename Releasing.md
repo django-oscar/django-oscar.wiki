@@ -28,7 +28,6 @@ These are the steps involved.
 
         make messages
 
-* Merge in any i18n pull requests
 * Update compiled message files and commit:
 
         make compiledmessages
@@ -39,13 +38,13 @@ Build the CSS files from LESS using:
 
     make css
 
-We don't store the CSS files in git to avoid duplication problems.  The Less files are the definitive source.
-
 ### Docs
 
-Check all settings are documented.  Grab all used ones using:
+Ensure the docs build correctly (without warnings):
 
-    ack -hor "OSCAR_\w+" oscar/ | sort | uniq
+    make docs
+
+Ensure the release branch is enabled on readthedocs and the docs are building correctly there.
 
 ### Contributors
 
@@ -70,14 +69,6 @@ The following commands can be used to do most of the necessary work if matches a
     find . -type f -name 00*.py | xargs sed -i "s/'object_name': 'User'/'object_name': AUTH_USER_MODEL_NAME/g"
     find . -type f -name 00*.py | xargs sed -i "s/to=orm\['auth.User'\]/to=orm[AUTH_USER_MODEL]/g"
 
-### Things to check
-
-Before pushing to PyPI:
-
-* Make sure the tests pass (obviously)
-* Update the `CHANGELOG` with details of the new release, including any relevant upgrading notes
-* Ensure docs are building on readthedocs correctly.
-
 ## Release
 
 Push to PyPI:
@@ -90,7 +81,7 @@ Push to PyPI:
 * Email mailing list with link to release notes
 * Update readthedocs to use the new version as the latest (only relevant for major version bumps)
 * Update Google Drive stats
-* Update oscarcommerce.com
+* Update oscarcommerce.com (if appropriate)
 * Clean up remote branches that are no longer needed.  Delete with:
     
         git push origin :branch-to-delete
