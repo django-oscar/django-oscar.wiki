@@ -4,11 +4,13 @@ These are the steps involved.
 
 ## Pre-release
 
-### Tests
+### Ensure tests are passing
+
+* Run them `./runtests.py`
 
 * Check Travis
 
-* Run tox
+* Run tox to check all versions are working
 
         tox
 
