@@ -58,6 +58,10 @@ Ensure that any new migrations are correctly numbered (i.e. there are no apps wi
 
     git log --name-status 0.3.. | grep migration 
 
+Or just view all migrations:
+
+    find . | grep migrations | grep 0
+
 Ensure that the User model isn't hard-coded in any of the migrations. You can either do the manual process below or try [swapify](https://github.com/elbaschid/swapify).
 
     ack-grep --noignore-dir=migrations "'auth.[uU]ser'"
@@ -85,5 +89,8 @@ Push to PyPI:
 * Clean up remote branches that are no longer needed.  Delete with:
     
         git push origin :branch-to-delete
+
+* Merge release branch back into master
+
 
 Have a banana!
