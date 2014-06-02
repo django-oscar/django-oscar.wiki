@@ -65,6 +65,24 @@ Gotchas:
 * The slug of the first page in the list is ignored (as it is treated as the homepage).
 * The admin shows a JS alert warning of unsaved plugins even tho they are saved.
 
+# Wagtail
+
+Quite slick dashboard but wants to own the whole site (ie manage users and that kind of thing). Might be 
+tricky to marry with Oscar's dashboard.
+
+Does have:
+
+* Nicely designed dashboard
+* Asset manager
+
+Doesn't have (AFAICT):
+
+* Date-based publishing
+* In-page editing
+
+
+
+
 # FancyPages
 
 # Opps
