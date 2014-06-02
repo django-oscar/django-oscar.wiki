@@ -67,6 +67,10 @@ Gotchas:
 
 # Wagtail
 
+Details:
+- Tested with v0.3
+- Branch: cms/wagtail
+
 Quite slick dashboard but wants to own the whole site (ie manage users and that kind of thing). Might be 
 tricky to marry with Oscar's dashboard.
 
@@ -79,6 +83,13 @@ Doesn't have (AFAICT):
 
 * Date-based publishing
 * In-page editing
+* i18n support
+
+Installation
+
+* No instructions for installing from scratch - only notes on forking away from a demo site.
+* Templates need SCSS by default
+* Got stuck when asked for a page-type to create...
 
 
 
