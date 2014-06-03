@@ -78,6 +78,7 @@ Does have:
 
 * Nicely designed dashboard
 * Asset manager
+* Moderation workflow
 
 Doesn't have (AFAICT):
 
