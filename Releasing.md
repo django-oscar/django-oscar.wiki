@@ -34,7 +34,7 @@ These are the steps involved.
 
 ### CSS
 
-Build the CSS files from LESS using:
+Build the CSS files from LESS using (it should match the committed CSS):
 
     make css
 
