@@ -75,9 +75,11 @@ The following commands can be used to do most of the necessary work if matches a
 
 ## Release
 
+Consider releasing a wheel additionally to the source release.
+
 Push to PyPI:
 
-    ./setup.py sdist upload
+    ./setup.py sdist [bdist_wheel?] upload 
 
 ## Post-release
 
