@@ -94,6 +94,7 @@ Push to PyPI:
         git push origin :branch-to-delete
 
 * Merge release branch back into master
+* Create a new branch at ReadTheDocs
 
 
 Have a banana!
