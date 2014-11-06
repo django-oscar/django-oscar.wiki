@@ -24,10 +24,6 @@ These are the steps involved.
       
         tx pull -a -f
 
-* Update `.po` files for all locales with:
-
-        make messages
-
 * Update compiled message files and commit:
 
         make compiledmessages
