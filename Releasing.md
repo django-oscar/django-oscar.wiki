@@ -71,10 +71,17 @@ The following commands can be used to do most of the necessary work if matches a
 
 ## Release
 
-Release both a source distribution and a wheel to PyPi.
+Make a commit that bumps the version number to ``final``, and tag that commit, e.g.:
 
-Push to PyPI:
-    
+    $ git tag <version, e.g 1.0>
+
+Push the branch and the tag:
+
+    $ git push
+    $ git push origin -t <tag name, e.g 1.0>
+
+Release both a source distribution and a wheel to PyPi:
+
     $ pip install --upgrade pip wheel
     $ ./setup.py sdist bdist_wheel upload 
 
@@ -91,6 +98,7 @@ Push to PyPI:
 
 * Merge release branch back into master
 * Update ReadTheDocs branches
+* Bump the Oscar version on master, and add release notes for the new version. Onwards!
 
 
 Have a banana!
