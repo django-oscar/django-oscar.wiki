@@ -97,7 +97,6 @@ Release both a source distribution and a wheel to PyPi:
         git push origin :branch-to-delete
 
 * Merge release branch back into master
-* Update ReadTheDocs branches
 * Bump the Oscar version on master, and add release notes for the new version. Onwards!
 
 
