@@ -78,7 +78,7 @@ Make a commit that bumps the version number to ``final``, and tag that commit, e
 Push the branch and the tag:
 
     $ git push
-    $ git push origin -t <tag name, e.g 1.0>
+    $ git push origin <tag name, e.g 1.0>
 
 Release both a source distribution and a wheel to PyPi:
 
