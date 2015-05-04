@@ -50,24 +50,10 @@ Update list of Oscar contributors:
 
 ### Migrations
 
-Ensure that any new migrations are correctly numbered (i.e. there are no apps with two migrations using the same   number).  You can view the migrations committed since a tag using:
+Ensure that no migrations are outstanding.
 
-    git log --name-status 0.3.. | grep migration 
+    sites/[sandbox|demo|us]/manage.py makemigrations
 
-Or just view all migrations:
-
-    find . | grep migrations | grep 0
-
-Ensure that the User model isn't hard-coded in any of the migrations. You can either do the manual process below or try [swapify](https://github.com/elbaschid/swapify).
-
-    ack-grep --noignore-dir=south_migrations "'auth.[uU]ser'"
-
-The following commands can be used to do most of the necessary work if matches are found. You still need to add the import ``from oscar.core.compat import AUTH_USER_MODEL, AUTH_USER_MODEL_NAME`` to changed files.
-
-    find . -type f -name 00*.py -path "*/south_migrations/*" | xargs sed -i "s/u'auth.user':/AUTH_USER_MODEL:/g" &&
-    find . -type f -name 00*.py -path "*/south_migrations/*" | xargs sed -i "s/u\"orm\['auth.User'\]\"/u\"orm['{0}']\".format(AUTH_USER_MODEL)/g" &&
-    find . -type f -name 00*.py -path "*/south_migrations/*" | xargs sed -i "s/'object_name': 'User'/'object_name': AUTH_USER_MODEL_NAME/g" &&
-    find . -type f -name 00*.py -path "*/south_migrations/*" | xargs sed -i "s/to=orm\['auth.User'\]/to=orm[AUTH_USER_MODEL]/g"
 
 ## Release
 
