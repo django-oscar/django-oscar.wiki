@@ -52,7 +52,7 @@ Update list of Oscar contributors:
 
 Ensure that no migrations are outstanding.
 
-    sites/[sandbox|demo|us]/manage.py makemigrations
+    sandbox/manage.py makemigrations
 
 
 ## Release
