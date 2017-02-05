@@ -6,17 +6,17 @@ These are the steps involved.
 
 ### Ensure tests are passing
 
-* Run them `./runtests.py`
+* Run them `make test`
 
 * Check Travis
 
-* Run tox to check all versions are working
+* Run tox to check all versions are working (``pip install detox``)
 
-        tox
+        detox
 
 ### Lint
 
-        ./lint.sh
+        make lint
 
 ### Translation strings
 
