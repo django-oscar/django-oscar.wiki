@@ -48,13 +48,6 @@ Update list of Oscar contributors:
 
     git log --format="%aN" | sort | uniq -c | sort -rn | awk '$1>=$THRESHOLD {$1=""; print $0}' | cut -d" " -f2- > AUTHORS
 
-### Migrations
-
-Ensure that no migrations are outstanding.
-
-    sandbox/manage.py makemigrations
-
-
 ## Release
 
 Make a commit that bumps the version number to ``final``, and tag that commit, e.g.:
@@ -68,8 +61,9 @@ Push the branch and the tag:
 
 Release both a source distribution and a wheel to PyPi:
 
-    $ pip install --upgrade pip wheel
-    $ ./setup.py sdist bdist_wheel upload 
+    $ pip install --upgrade pip wheel twine
+    $ ./setup.py sdist bdist_wheel
+    $ twine upload dist/*
 
 ## Post-release
 
