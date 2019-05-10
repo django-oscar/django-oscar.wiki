@@ -26,7 +26,7 @@ These are the steps involved.
 
 * Update compiled message files and commit:
 
-        make compiledmessages
+        make compile_translations
 
 ### CSS
 
