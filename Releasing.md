@@ -62,8 +62,11 @@ Push the branch and the tag:
 Release both a source distribution and a wheel to PyPi:
 
     $ pip install --upgrade pip wheel twine
-    $ ./setup.py clean --all
-    $ ./setup.py sdist bdist_wheel
+    $ npm ci
+    $ rm -rf src/oscar/static/
+    $ npm run build
+    $ python setup.py clean --all
+    $ python setup.py sdist bdist_wheel
     $ twine upload dist/*
 
 ## Post-release
