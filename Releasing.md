@@ -6,13 +6,7 @@ These are the steps involved.
 
 ### Ensure tests are passing
 
-* Run them `make test`
-
-* Check Travis
-
-* Run tox to check all versions are working (``pip install detox``)
-
-        detox
+* Run `pytest` and check that the tests on Github actions are passing.
 
 ### Lint
 
@@ -27,12 +21,6 @@ These are the steps involved.
 * Update compiled message files and commit:
 
         make compile_translations
-
-### CSS
-
-Build the CSS files from LESS using (it should match the committed CSS):
-
-    make css
 
 ### Docs
 
