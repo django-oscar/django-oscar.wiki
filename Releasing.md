@@ -38,6 +38,13 @@ Update list of Oscar contributors:
 
 ## Release
 
+Update the oscar version in the following files:
+    - src/oscar/__init__.py
+    - package.json
+    - package-lock.json (two occurrences)
+
+Commit these changes.
+
 Make a commit that bumps the version number to ``final``, and tag that commit, e.g.:
 
     $ git tag <version, e.g 1.0>
@@ -46,6 +53,8 @@ Push the branch and the tag:
 
     $ git push
     $ git push origin <tag name, e.g 1.0>
+
+Create a new branch ``releases/<version>`` and push it.
 
 Release both a source distribution and a wheel to PyPi:
 
