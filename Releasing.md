@@ -39,9 +39,9 @@ Update list of Oscar contributors:
 ## Release
 
 Update the oscar version in the following files:
-    - src/oscar/__init__.py
-    - package.json
-    - package-lock.json (two occurrences)
+* `src/oscar/__init__.py`
+* `package.json`
+* `package-lock.json (two occurrences)`
 
 Commit these changes.
 
