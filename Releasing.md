@@ -61,6 +61,8 @@ Release both a source distribution and a wheel to PyPi:
     $ pip install --upgrade pip wheel twine
     $ npm ci
     $ rm -rf src/oscar/static/
+    $ rm -rf dist/
+    $ rm -rf build/
     $ npm run build
     $ python setup.py clean --all
     $ python setup.py sdist bdist_wheel
